@@ -2,10 +2,6 @@
 
 IoT-driven predictive waste collection under missing telemetry and flood disruption: a Zanzibar pilot design.
 
-**Research guide:** Prof. Manoj Kumar | IIT Madras Zanzibar
-
-## Status
-This repository is a reconstructed starter simulation inspired by the research project. It is not the original paper implementation, a field deployment, or a reproduction of published results. The underlying CV lists an accepted, unpublished workshop paper; this repository does not establish its publication status.
 
 ## Overview
 Missing fill-level observations can cause urgent waste bins to be overlooked; flooded roads can make collection routes infeasible. This prototype compares a trend-based fill predictor with a last-observed baseline, using the same closure-aware routing policy. A perfect-information reference uses held-out actual fill levels.
