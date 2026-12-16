@@ -9,7 +9,7 @@ flood disruptions in Zanzibar.
 **Predictive Waste Collection under Missing Telemetry and
 Flood Disruption: A Zanzibar Pilot Design**
 
-- Venue: IEEE AIoT 2026 — SustainableAIoT-Afrasia Workshop
+- Venue: IEEE AIoT 2026 - SustainableAIoT-Afrasia Workshop
 - Paper ID: 242
 - Status: Accepted for presentation; unpublished.
 
