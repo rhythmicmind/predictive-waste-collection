@@ -1,0 +1,1 @@
+"""Predictive waste collection simulation."""
